@@ -1,0 +1,163 @@
+/* ═══════════════════════════════════════════════════
+   animations.css — Animaciones y Efectos
+   Infusión – Código Descafeinado
+═══════════════════════════════════════════════════ */
+
+
+/* ── Reveal al hacer scroll ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Delay escalonado para grupos */
+.reveal:nth-child(2) { transition-delay: 0.1s; }
+.reveal:nth-child(3) { transition-delay: 0.2s; }
+.reveal:nth-child(4) { transition-delay: 0.3s; }
+.reveal:nth-child(5) { transition-delay: 0.4s; }
+
+
+/* ── Parpadeo del cursor tipo terminal ── */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.cursor-blink::after {
+  content: '|';
+  color: var(--color-accent);
+  animation: blink 1s step-end infinite;
+  margin-left: 2px;
+}
+
+
+/* ── Glow pulsante en elementos con acento ── */
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 8px rgba(0, 255, 163, 0.2); }
+  50% { box-shadow: 0 0 24px rgba(0, 255, 163, 0.5); }
+}
+
+.glow-pulse {
+  animation: glow-pulse 3s ease infinite;
+}
+
+
+/* ── Scan line (efecto CRT decorativo) ── */
+.code-editor::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--color-accent), transparent);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-base);
+}
+
+.code-editor:hover::after {
+  opacity: 0.3;
+  animation: scan-line 3s linear infinite;
+}
+
+@keyframes scan-line {
+  0% { top: 0; }
+  100% { top: 100%; }
+}
+
+
+/* ── Shimmer para carga ── */
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-bg-3) 25%,
+    var(--color-bg-2) 50%,
+    var(--color-bg-3) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-sm);
+}
+
+
+/* ── Entrada del hero ── */
+.hero__eyebrow  { animation: fadeUp 0.6s ease 0.1s both; }
+.hero__title    { animation: fadeUp 0.6s ease 0.2s both; }
+.hero__slogan   { animation: fadeUp 0.6s ease 0.35s both; }
+.hero__actions  { animation: fadeUp 0.6s ease 0.45s both; }
+.hero__stats    { animation: fadeUp 0.6s ease 0.55s both; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+
+/* ── Efecto neón en el acento del header ── */
+.logo__bracket {
+  text-shadow: 0 0 12px rgba(0, 255, 163, 0.6);
+}
+
+
+/* ── Typing effect para el input del challenge ── */
+.code-challenge__input:focus {
+  animation: none;
+}
+
+
+/* ── Transición de filtros de catálogo ── */
+.product-card {
+  transition: opacity var(--transition-base), transform var(--transition-base),
+              border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.product-card.filtering-out {
+  opacity: 0;
+  transform: scale(0.95);
+  pointer-events: none;
+}
+
+.product-card.filtering-in {
+  animation: popIn 0.3s var(--transition-spring);
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+
+/* ── Success/Error del challenge ── */
+@keyframes successFlash {
+  0%   { box-shadow: 0 0 0 rgba(0, 255, 163, 0); }
+  50%  { box-shadow: 0 0 40px rgba(0, 255, 163, 0.4); }
+  100% { box-shadow: 0 0 0 rgba(0, 255, 163, 0); }
+}
+
+.code-editor.success-flash {
+  animation: successFlash 0.8s ease;
+}
+
+@keyframes errorShake {
+  0%, 100% { transform: translateX(0); }
+  20%  { transform: translateX(-6px); }
+  40%  { transform: translateX(6px); }
+  60%  { transform: translateX(-4px); }
+  80%  { transform: translateX(4px); }
+}
+
+.code-editor.error-shake {
+  animation: errorShake 0.4s ease;
+}

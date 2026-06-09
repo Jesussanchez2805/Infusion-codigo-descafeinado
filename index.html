@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ── SEO ── -->
+  <title>Infusión – Código Descafeinado | Cafetería Tech en Bucaramanga</title>
+  <meta name="description" content="Espacio phygital para desarrolladores, diseñadores y nómadas digitales. Café de especialidad + infraestructura tech-first. El combustible de tu próxima gran línea de código." />
+  <meta name="keywords" content="cafetería tech, coworking café, desarrolladores, programadores, café especialidad, Bucaramanga, Floridablanca" />
+  <meta name="author" content="Infusión – Código Descafeinado" />
+
+  <!-- ── Open Graph ── -->
+  <meta property="og:title" content="Infusión – Código Descafeinado" />
+  <meta property="og:description" content="El combustible de tu próxima gran línea de código." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CO" />
+
+  <!-- ── Favicon ── -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- ── Google Fonts: JetBrains Mono + Space Grotesk ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- ── Estilos modulares ── -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════
+       HEADER / NAVBAR
+  ══════════════════════════════════════ -->
+  <header class="header" id="top" role="banner">
+    <nav class="navbar" aria-label="Navegación principal">
+
+      <!-- Logo -->
+      <a href="#top" class="navbar__logo" aria-label="Infusión Inicio">
+        <span class="logo__bracket" aria-hidden="true">{</span>
+        <span class="logo__text">Infusión</span>
+        <span class="logo__sub">Código Descafeinado</span>
+        <span class="logo__bracket" aria-hidden="true">}</span>
+      </a>
+
+      <!-- Links de navegación -->
+      <ul class="navbar__links" role="list" id="nav-links">
+        <li><a href="#nosotros" class="nav-link">// Nosotros</a></li>
+        <li><a href="#catalogo" class="nav-link">// Menú</a></li>
+        <li><a href="#servicios" class="nav-link">// Servicios</a></li>
+        <li><a href="#compile-challenge" class="nav-link nav-link--highlight">[ Challenge ]</a></li>
+        <li><a href="#contacto" class="nav-link">// Contacto</a></li>
+      </ul>
+
+      <!-- Botón CTA desktop -->
+      <a href="#compile-challenge" class="btn btn--primary navbar__cta" aria-label="Ir al Compile Challenge">
+        <span aria-hidden="true">&gt;_</span> Empezar
+      </a>
+
+      <!-- Botón hamburguesa (móvil) -->
+      <button
+        class="navbar__hamburger"
+        id="hamburger-btn"
+        aria-expanded="false"
+        aria-controls="nav-links"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+
+    </nav>
+  </header>
+
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <main id="main-content">
+
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+
+      <!-- Decoración de código de fondo -->
+      <div class="hero__code-bg" aria-hidden="true">
+        <pre class="code-rain">
+<span>const café = new Infusión();</span>
+<span>// deep_work.init()</span>
+<span>if (sueño) { pedir_café() }</span>
+<span>git commit -m "gran idea"</span>
+<span>npm install productividad</span>
+<span>while(true) { crear() }</span>
+        </pre>
+      </div>
+
+      <div class="hero__content">
+        <!-- Eyebrow label -->
+        <p class="hero__eyebrow" aria-label="Espacio phygital en Floridablanca">
+          <span class="tag">&lt;phygital&gt;</span> Floridablanca, Santander
+        </p>
+
+        <!-- Título principal -->
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__title--line1">Infusión</span>
+          <span class="hero__title--line2">Código<br />Descafeinado</span>
+        </h1>
+
+        <!-- Eslogan -->
+        <p class="hero__slogan">
+          El combustible de tu próxima<br />
+          <strong class="hero__slogan--highlight">gran línea de código.</strong>
+        </p>
+
+        <!-- CTAs -->
+        <div class="hero__actions">
+          <a href="#catalogo" class="btn btn--primary">
+            <span aria-hidden="true">☕</span> Ver Menú
+          </a>
+          <a href="#compile-challenge" class="btn btn--ghost">
+            <span aria-hidden="true">&gt;_</span> The Compile Challenge
+          </a>
+        </div>
+
+        <!-- Stats rápidas -->
+        <div class="hero__stats" role="list" aria-label="Estadísticas del espacio">
+          <div class="stat" role="listitem">
+            <span class="stat__number" data-target="1000">0</span>
+            <span class="stat__unit">Mbps</span>
+            <span class="stat__label">WiFi simétrico</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__number" data-target="12">0</span>
+            <span class="stat__unit">+</span>
+            <span class="stat__label">Blends únicos</span>
+          </div>
+          <div class="stat" role="listitem">
+            <span class="stat__number" data-target="4">0</span>
+            <span class="stat__unit"></span>
+            <span class="stat__label">Zoom Booths</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <a href="#nosotros" class="hero__scroll" aria-label="Ir a la sección Nosotros">
+        <span class="scroll__label">scroll</span>
+        <span class="scroll__arrow" aria-hidden="true">↓</span>
+      </a>
+
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         NOSOTROS
+    ══════════════════════════════════════ -->
+    <section class="section nosotros" id="nosotros" aria-labelledby="nosotros-title">
+      <div class="container">
+
+        <!-- Header de sección -->
+        <header class="section__header reveal">
+          <p class="section__eyebrow">// about_us.js</p>
+          <h2 class="section__title" id="nosotros-title">¿Qué es<br /><em>Infusión?</em></h2>
+        </header>
+
+        <div class="nosotros__grid">
+
+          <!-- Texto descriptivo -->
+          <div class="nosotros__text reveal">
+            <p class="nosotros__lead">
+              No somos solo una cafetería. Somos el <strong>espacio donde el café de especialidad
+              se fusiona con la tecnología de alto rendimiento</strong> para crear el ambiente
+              ideal para quien construye el futuro.
+            </p>
+            <p>
+              "Descafeinado" no es literal — tendremos cafeína de la buena.
+              Es una metáfora: <em>bajar el ruido mental para programar con claridad.</em>
+            </p>
+            <p>
+              Diseñado bajo los arquetipos del <strong>Creador</strong> y el <strong>Sabio</strong>,
+              hablamos el lenguaje de la lógica pero con la calidez de una buena taza.
+            </p>
+          </div>
+
+          <!-- Cards de valores -->
+          <div class="nosotros__values" role="list">
+
+            <article class="value-card reveal" role="listitem">
+              <span class="value-card__icon" aria-hidden="true">⚡</span>
+              <h3 class="value-card__title">Tech-First</h3>
+              <p>Infraestructura diseñada para la productividad: WiFi simétrico, monitores plug-and-play, Zoom Booths insonorizadas.</p>
+            </article>
+
+            <article class="value-card reveal" role="listitem">
+              <span class="value-card__icon" aria-hidden="true">☕</span>
+              <h3 class="value-card__title">Café de Especialidad</h3>
+              <p>Tueste preciso, orígenes seleccionados y métodos que respetan cada nota de sabor. No hay lugar para el café mediocre.</p>
+            </article>
+
+            <article class="value-card reveal" role="listitem">
+              <span class="value-card__icon" aria-hidden="true">🤝</span>
+              <h3 class="value-card__title">Comunidad Hub</h3>
+              <p>Hackathons, charlas de IA, tablón de vacantes y pizarras de código compartido. El networking sucede aquí.</p>
+            </article>
+
+            <article class="value-card reveal" role="listitem">
+              <span class="value-card__icon" aria-hidden="true">🧠</span>
+              <h3 class="value-card__title">Deep Work</h3>
+              <p>Ambiente diseñado para el trabajo profundo. Zonas de silencio, luz calibrada y snacks que no ensucian el teclado.</p>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         CATÁLOGO / MENÚ
+    ══════════════════════════════════════ -->
+    <section class="section catalogo" id="catalogo" aria-labelledby="catalogo-title">
+      <div class="container">
+
+        <header class="section__header reveal">
+          <p class="section__eyebrow">&lt;menu /&gt;</p>
+          <h2 class="section__title" id="catalogo-title">Menú<br /><em>Hacker-Friendly</em></h2>
+          <p class="section__desc">Cafés nombrados bajo conceptos de código. Snacks diseñados para no interrumpir el flow.</p>
+        </header>
+
+        <!-- Filtros de categoría -->
+        <div class="catalogo__filters" role="group" aria-label="Filtrar productos por categoría">
+          <button class="filter-btn filter-btn--active" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="filter-btn" data-filter="espresso" aria-pressed="false">Espresso</button>
+          <button class="filter-btn" data-filter="cold" aria-pressed="false">Cold Brew</button>
+          <button class="filter-btn" data-filter="snack" aria-pressed="false">Snacks</button>
+          <button class="filter-btn" data-filter="especial" aria-pressed="false">Especiales</button>
+        </div>
+
+        <!-- Grid de productos -->
+        <div class="catalogo__grid" id="products-grid" role="list">
+
+          <!-- Producto 1 -->
+          <article class="product-card reveal" role="listitem" data-category="espresso">
+            <div class="product-card__badge">
+              <code>v1.0</code>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__tag">&lt;espresso /&gt;</span>
+              <h3 class="product-card__name">Beta Blend</h3>
+              <p class="product-card__desc">Espresso doble con notas de chocolate y frutos rojos. La versión en constante mejora de nuestro café insignia.</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">$8.500</span>
+                <a href="#contacto" class="btn btn--sm btn--primary">Pedir</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 2 -->
+          <article class="product-card reveal" role="listitem" data-category="espresso">
+            <div class="product-card__badge product-card__badge--hot">
+              <code>hot</code>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__tag">&lt;espresso /&gt;</span>
+              <h3 class="product-card__name">Cyber Espresso</h3>
+              <p class="product-card__desc">Ristretto de origen único. Concentrado, preciso y sin ruido. Para cuando necesitas compilar rápido.</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">$7.000</span>
+                <a href="#contacto" class="btn btn--sm btn--primary">Pedir</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 3 -->
+          <article class="product-card reveal" role="listitem" data-category="cold">
+            <div class="product-card__badge product-card__badge--new">
+              <code>new!</code>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__tag">&lt;cold_brew /&gt;</span>
+              <h3 class="product-card__name">Overclocked Cold Brew</h3>
+              <p class="product-card__desc">72 horas de extracción en frío. Alta concentración de cafeína. Para sesiones de code sin límite de tiempo.</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">$12.000</span>
+                <a href="#contacto" class="btn btn--sm btn--primary">Pedir</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 4 -->
+          <article class="product-card reveal" role="listitem" data-category="cold">
+            <div class="product-card__body">
+              <span class="product-card__tag">&lt;cold_brew /&gt;</span>
+              <h3 class="product-card__name">NULL Pointer Nitro</h3>
+              <p class="product-card__desc">Cold brew con nitrógeno. Cremoso, oscuro, sin azúcar. Cuando el error no existe y el café tampoco decepciona.</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">$13.500</span>
+                <a href="#contacto" class="btn btn--sm btn--primary">Pedir</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 5 -->
+          <article class="product-card reveal" role="listitem" data-category="especial">
+            <div class="product-card__badge product-card__badge--hot">
+              <code>★</code>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__tag">&lt;especial /&gt;</span>
+              <h3 class="product-card__name">Stack Overflow Latte</h3>
+              <p class="product-card__desc">Espresso + leche de avena + sirope de caramelo oscuro. Para cuando ya encontraste la respuesta y mereces celebrarlo.</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">$11.000</span>
+                <a href="#contacto" class="btn btn--sm btn--primary">Pedir</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 6 -->
+          <article class="product-card reveal" role="listitem" data-category="snack">
+            <div class="product-card__body">
+              <span class="product-card__tag">&lt;snack /&gt;</span>
+              <h3 class="product-card__name">Byte Bites</h3>
+              <p class="product-card__desc">Mix de frutos secos y chocolate oscuro. Sin migas. Sin grasa en el trackpad. Energía limpia para el cerebro.</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">$6.000</span>
+                <a href="#contacto" class="btn btn--sm btn--primary">Pedir</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 7 -->
+          <article class="product-card reveal" role="listitem" data-category="snack">
+            <div class="product-card__body">
+              <span class="product-card__tag">&lt;snack /&gt;</span>
+              <h3 class="product-card__name">Merge Conflict Wrap</h3>
+              <p class="product-card__desc">Wrap de pollo al curry con aguacate. Fácil de comer con una mano. La otra mano siempre en el teclado.</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">$18.000</span>
+                <a href="#contacto" class="btn btn--sm btn--primary">Pedir</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Producto 8 -->
+          <article class="product-card reveal" role="listitem" data-category="especial">
+            <div class="product-card__body">
+              <span class="product-card__tag">&lt;especial /&gt;</span>
+              <h3 class="product-card__name">Dark Mode Mocha</h3>
+              <p class="product-card__desc">Espresso + chocolate negro 70% + leche de almendra. Tan oscuro y sofisticado como tu tema de editor favorito.</p>
+              <div class="product-card__footer">
+                <span class="product-card__price">$10.500</span>
+                <a href="#contacto" class="btn btn--sm btn--primary">Pedir</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         SERVICIOS INNOVADORES
+    ══════════════════════════════════════ -->
+    <section class="section servicios" id="servicios" aria-labelledby="servicios-title">
+      <div class="container">
+
+        <header class="section__header reveal">
+          <p class="section__eyebrow">// services.config.js</p>
+          <h2 class="section__title" id="servicios-title">Infraestructura<br /><em>Tech-First</em></h2>
+        </header>
+
+        <div class="servicios__grid">
+
+          <article class="servicio-card reveal" aria-labelledby="svc-wifi">
+            <div class="servicio-card__icon" aria-hidden="true">📡</div>
+            <h3 class="servicio-card__title" id="svc-wifi">WiFi Simétrico 1 Gbps</h3>
+            <p>No es "WiFi gratis". Es conectividad simétrica de 1 Gbps, sin throttling, con red dedicada para trabajo.</p>
+            <ul class="servicio-card__specs" aria-label="Especificaciones">
+              <li><code>latencia &lt; 5ms</code></li>
+              <li><code>uptime: 99.9%</code></li>
+              <li><code>VPN: friendly</code></li>
+            </ul>
+          </article>
+
+          <article class="servicio-card reveal" aria-labelledby="svc-monitors">
+            <div class="servicio-card__icon" aria-hidden="true">🖥️</div>
+            <h3 class="servicio-card__title" id="svc-monitors">Monitores Plug-and-Play</h3>
+            <p>Zonas equipadas con monitores curvos ultra-wide. Solo conecta tu cable y empieza. Sin configuraciones.</p>
+            <ul class="servicio-card__specs" aria-label="Especificaciones">
+              <li><code>34" ultrawide</code></li>
+              <li><code>USB-C + HDMI</code></li>
+              <li><code>carga_inalámbrica: true</code></li>
+            </ul>
+          </article>
+
+          <article class="servicio-card reveal" aria-labelledby="svc-booths">
+            <div class="servicio-card__icon" aria-hidden="true">🔇</div>
+            <h3 class="servicio-card__title" id="svc-booths">Zoom Booths</h3>
+            <p>4 cabinas insonorizadas para videollamadas, demos con clientes o entrevistas técnicas. Reserva en la app.</p>
+            <ul class="servicio-card__specs" aria-label="Especificaciones">
+              <li><code>soundproofing: 40dB</code></li>
+              <li><code>ring_light: incluido</code></li>
+              <li><code>reserva: 30min slots</code></li>
+            </ul>
+          </article>
+
+          <article class="servicio-card reveal" aria-labelledby="svc-community">
+            <div class="servicio-card__icon" aria-hidden="true">🧑‍💻</div>
+            <h3 class="servicio-card__title" id="svc-community">Community Hub</h3>
+            <p>Pizarras interactivas, tablón de vacantes tech, eventos semanales. Hackathons cada fin de semana.</p>
+            <ul class="servicio-card__specs" aria-label="Especificaciones">
+              <li><code>eventos: weekly</code></li>
+              <li><code>tipo: ["hackathon", "charla IA"]</code></li>
+              <li><code>networking: organic</code></li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         THE COMPILE CHALLENGE (Servicio innovador)
+    ══════════════════════════════════════ -->
+    <section class="section compile-challenge" id="compile-challenge" aria-labelledby="challenge-title">
+      <div class="container">
+
+        <header class="section__header reveal">
+          <p class="section__eyebrow">// compile_challenge.run()</p>
+          <h2 class="section__title" id="challenge-title">The Compile<br /><em>Challenge</em></h2>
+          <p class="section__desc">
+            Resuelve el reto del día. Gana <strong>Tokens de Código</strong> canjeables por café gratis, snacks o descuentos tech.
+          </p>
+        </header>
+
+        <!-- Editor de código simulado -->
+        <div class="code-editor reveal" role="region" aria-label="Editor de código - Compile Challenge">
+
+          <!-- Barra de título del editor -->
+          <div class="code-editor__titlebar" aria-hidden="true">
+            <div class="titlebar__dots">
+              <span class="dot dot--red"></span>
+              <span class="dot dot--yellow"></span>
+              <span class="dot dot--green"></span>
+            </div>
+            <span class="titlebar__name">reto_del_dia.js — Infusión IDE</span>
+            <span class="titlebar__badge">● Sin guardar</span>
+          </div>
+
+          <!-- Contenido del editor -->
+          <div class="code-editor__body">
+
+            <!-- Número de líneas -->
+            <div class="code-editor__lines" aria-hidden="true">
+              <span>1</span><span>2</span><span>3</span>
+              <span>4</span><span>5</span><span>6</span>
+              <span>7</span><span>8</span><span>9</span>
+              <span>10</span><span>11</span><span>12</span>
+            </div>
+
+            <!-- Código del reto -->
+            <div class="code-editor__content">
+              <div class="code-challenge__prompt">
+                <p class="code-comment">// 🏆 RETO DEL DÍA — Nivel: Junior Dev</p>
+                <p class="code-comment">// Encuentra el bug en la siguiente función:</p>
+                <p class="code-blank"></p>
+                <p>
+                  <span class="code-keyword">function</span>
+                  <span class="code-fn"> sumaArray</span>
+                  <span class="code-punct">(arr) {</span>
+                </p>
+                <p>
+                  &nbsp;&nbsp;<span class="code-keyword">let</span>
+                  <span class="code-var"> total</span>
+                  <span class="code-punct"> = </span>
+                  <span class="code-num">0</span><span class="code-punct">;</span>
+                </p>
+                <p>
+                  &nbsp;&nbsp;<span class="code-keyword">for</span>
+                  <span class="code-punct">(</span>
+                  <span class="code-keyword">let</span>
+                  <span class="code-var"> i</span>
+                  <span class="code-punct"> = </span>
+                  <span class="code-num">0</span>
+                  <span class="code-punct">; i </span>
+                  <span class="code-op">&lt;=</span>
+                  <span class="code-var"> arr.length</span>
+                  <span class="code-punct">; i++) {</span>
+                </p>
+                <p>
+                  &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-var">total</span>
+                  <span class="code-punct"> += </span>
+                  <span class="code-var">arr</span>
+                  <span class="code-punct">[i];</span>
+                </p>
+                <p><span class="code-punct">&nbsp;&nbsp;}</span></p>
+                <p>
+                  &nbsp;&nbsp;<span class="code-keyword">return</span>
+                  <span class="code-var"> total</span><span class="code-punct">;</span>
+                </p>
+                <p><span class="code-punct">}</span></p>
+              </div>
+
+              <!-- Input de respuesta -->
+              <div class="code-challenge__answer" id="challenge-answer-area">
+                <label for="challenge-input" class="code-comment">
+                  // Tu respuesta: (describe el bug en una línea)
+                </label>
+                <div class="code-challenge__input-row">
+                  <span class="code-prompt" aria-hidden="true">&gt;&nbsp;</span>
+                  <input
+                    type="text"
+                    id="challenge-input"
+                    class="code-challenge__input"
+                    placeholder="El bug está en..."
+                    autocomplete="off"
+                    aria-label="Escribe tu respuesta al reto del día"
+                    maxlength="200"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Barra de estado del editor -->
+          <div class="code-editor__statusbar" aria-live="polite" id="challenge-status">
+            <span class="status__lang">JavaScript</span>
+            <span class="status__line">Ln 1, Col 1</span>
+            <span class="status__tokens" id="token-display">🪙 Tokens: 0</span>
+          </div>
+        </div>
+
+        <!-- Botones de acción -->
+        <div class="compile-challenge__actions reveal">
+          <button class="btn btn--primary btn--lg" id="submit-challenge" aria-label="Enviar respuesta al reto">
+            <span aria-hidden="true">▶</span> Compilar Respuesta
+          </button>
+          <button class="btn btn--ghost" id="reset-challenge" aria-label="Limpiar respuesta">
+            <span aria-hidden="true">↺</span> Limpiar
+          </button>
+        </div>
+
+        <!-- Resultado de la compilación -->
+        <div class="compile-result" id="compile-result" aria-live="assertive" hidden>
+          <!-- Se inyecta dinámicamente por JS -->
+        </div>
+
+        <!-- Info de tokens -->
+        <div class="tokens-info reveal">
+          <h3 class="tokens-info__title">¿Cómo funcionan los <em>Tokens de Código</em>?</h3>
+          <div class="tokens-info__grid">
+            <div class="token-item">
+              <span class="token-item__icon" aria-hidden="true">🪙</span>
+              <p><strong>5 tokens</strong> = Café del día gratis</p>
+            </div>
+            <div class="token-item">
+              <span class="token-item__icon" aria-hidden="true">🪙🪙</span>
+              <p><strong>10 tokens</strong> = Snack a elección</p>
+            </div>
+            <div class="token-item">
+              <span class="token-item__icon" aria-hidden="true">🏆</span>
+              <p><strong>25 tokens</strong> = 1 mes de membresía</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════
+         CONTACTO
+    ══════════════════════════════════════ -->
+    <section class="section contacto" id="contacto" aria-labelledby="contacto-title">
+      <div class="container">
+
+        <header class="section__header reveal">
+          <p class="section__eyebrow">// contact.post()</p>
+          <h2 class="section__title" id="contacto-title">Encuéntranos<br /><em>& Conecta</em></h2>
+        </header>
+
+        <div class="contacto__grid">
+
+          <!-- Info de contacto -->
+          <div class="contacto__info reveal">
+
+            <address class="contact-details">
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">📍</span>
+                <div>
+                  <strong>Dirección</strong>
+                  <p>Floridablanca, Santander, Colombia</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">🕐</span>
+                <div>
+                  <strong>Horarios</strong>
+                  <p>Lun – Vie: <code>07:00 – 22:00</code></p>
+                  <p>Sáb – Dom: <code>08:00 – 20:00</code></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">📧</span>
+                <div>
+                  <strong>Email</strong>
+                  <a href="mailto:hola@infusion.dev">hola@infusion.dev</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">📱</span>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <a href="https://wa.me/573001234567" target="_blank" rel="noopener noreferrer">+57 300 123 4567</a>
+                </div>
+              </div>
+            </address>
+
+            <!-- Redes sociales -->
+            <div class="contact-social">
+              <p class="contact-social__label">// follow_us</p>
+              <div class="social-links" role="list">
+                <a href="#" class="social-link" role="listitem" aria-label="Instagram de Infusión" target="_blank" rel="noopener noreferrer">
+                  <span aria-hidden="true">ig</span>
+                </a>
+                <a href="#" class="social-link" role="listitem" aria-label="LinkedIn de Infusión" target="_blank" rel="noopener noreferrer">
+                  <span aria-hidden="true">in</span>
+                </a>
+                <a href="#" class="social-link" role="listitem" aria-label="GitHub de Infusión" target="_blank" rel="noopener noreferrer">
+                  <span aria-hidden="true">gh</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulario de contacto -->
+          <form class="contact-form reveal" id="contact-form" novalidate aria-label="Formulario de contacto">
+
+            <div class="form-group">
+              <label class="form-label" for="name">
+                <span class="form-label__code" aria-hidden="true">const</span> nombre
+              </label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-input"
+                placeholder="Tu nombre completo"
+                required
+                autocomplete="name"
+                aria-required="true"
+                aria-describedby="name-error"
+              />
+              <span class="form-error" id="name-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">
+                <span class="form-label__code" aria-hidden="true">const</span> email
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                placeholder="tu@email.com"
+                required
+                autocomplete="email"
+                aria-required="true"
+                aria-describedby="email-error"
+              />
+              <span class="form-error" id="email-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="interest">
+                <span class="form-label__code" aria-hidden="true">let</span> interés
+              </label>
+              <select
+                id="interest"
+                name="interest"
+                class="form-input form-select"
+                aria-required="false"
+              >
+                <option value="">// Selecciona una opción</option>
+                <option value="membresia">Membresía mensual</option>
+                <option value="evento">Organizar un evento</option>
+                <option value="zoom-booth">Reservar Zoom Booth</option>
+                <option value="info">Información general</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">
+                <span class="form-label__code" aria-hidden="true">var</span> mensaje
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                class="form-input form-textarea"
+                placeholder="// Escribe tu mensaje aquí..."
+                rows="4"
+                required
+                aria-required="true"
+                aria-describedby="message-error"
+              ></textarea>
+              <span class="form-error" id="message-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full" id="form-submit">
+              <span aria-hidden="true">✉</span> Enviar Mensaje
+            </button>
+
+            <!-- Feedback del formulario -->
+            <div class="form-feedback" id="form-feedback" aria-live="polite" hidden></div>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main><!-- /#main-content -->
+
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+
+      <div class="footer__grid">
+
+        <!-- Columna Brand -->
+        <div class="footer__brand">
+          <p class="footer__logo">
+            <span aria-hidden="true">{</span>Infusión<span aria-hidden="true">}</span>
+          </p>
+          <p class="footer__tagline">// Código Descafeinado</p>
+          <p class="footer__slogan">
+            <em>"El combustible de tu próxima<br />gran línea de código."</em>
+          </p>
+        </div>
+
+        <!-- Columna Navegación -->
+        <nav class="footer__nav" aria-label="Navegación del footer">
+          <h4 class="footer__nav-title">// Navegar</h4>
+          <ul role="list">
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#catalogo">Menú</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#compile-challenge">Compile Challenge</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <!-- Columna Servicios -->
+        <div class="footer__services">
+          <h4 class="footer__nav-title">// Servicios</h4>
+          <ul role="list">
+            <li>WiFi Simétrico 1 Gbps</li>
+            <li>Monitores Ultrawide</li>
+            <li>Zoom Booths</li>
+            <li>Community Hub</li>
+            <li>Hackathons semanales</li>
+          </ul>
+        </div>
+
+        <!-- Columna Status -->
+        <div class="footer__status">
+          <h4 class="footer__nav-title">// System Status</h4>
+          <div class="status-indicator">
+            <span class="status-dot status-dot--online" aria-hidden="true"></span>
+            <span>WiFi: <code>Online</code></span>
+          </div>
+          <div class="status-indicator">
+            <span class="status-dot status-dot--online" aria-hidden="true"></span>
+            <span>Zoom Booths: <code>2/4 disponibles</code></span>
+          </div>
+          <div class="status-indicator">
+            <span class="status-dot status-dot--warn" aria-hidden="true"></span>
+            <span>Capacidad: <code>78%</code></span>
+          </div>
+          <div class="status-indicator">
+            <span class="status-dot status-dot--online" aria-hidden="true"></span>
+            <span>Reto del día: <code>Activo</code></span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer bottom -->
+      <div class="footer__bottom">
+        <p>
+          <code>&copy; <span id="current-year"></span> Infusión – Código Descafeinado.</code>
+          Hecho con <span aria-label="amor y código">☕ + 💻</span> en Floridablanca, Colombia.
+        </p>
+        <p class="footer__built">
+          <code>build v1.0.0 | status: production</code>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════
+       SCRIPTS MODULARES
+  ══════════════════════════════════════ -->
+  <script src="js/utils.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/challenge.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

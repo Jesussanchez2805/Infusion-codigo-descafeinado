@@ -1,0 +1,146 @@
+/* ═══════════════════════════════════════════════════
+   responsive.css — Breakpoints (Mobile First)
+   Infusión – Código Descafeinado
+
+   Breakpoints:
+   sm  ≥ 640px
+   md  ≥ 768px
+   lg  ≥ 1024px
+   xl  ≥ 1280px
+═══════════════════════════════════════════════════ */
+
+
+/* ── sm: ≥ 640px ── */
+@media (min-width: 640px) {
+
+  :root { --container-pad: var(--space-6); }
+
+  .nosotros__values {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .catalogo__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .servicios__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .tokens-info__grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .hero__stats {
+    gap: var(--space-12);
+  }
+}
+
+
+/* ── md: ≥ 768px ── */
+@media (min-width: 768px) {
+
+  :root { --container-pad: var(--space-8); }
+
+  /* Navbar: mostrar links y ocultar hamburguesa */
+  .navbar__links {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    padding: 0;
+    background: none;
+    border: none;
+    animation: none;
+  }
+
+  .navbar__hamburger { display: none; }
+  .navbar__cta       { display: inline-flex; }
+  .logo__sub         { display: block; }
+
+  /* Secciones */
+  .section { padding: var(--space-24) 0; }
+
+  .section__title { font-size: var(--text-5xl); }
+
+  /* Nosotros grid 2 columnas */
+  .nosotros__grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: var(--space-16);
+  }
+
+  /* Catálogo 2 cols */
+  .catalogo__grid { grid-template-columns: 1fr 1fr; }
+
+  /* Servicios 2 cols */
+  .servicios__grid { grid-template-columns: 1fr 1fr; }
+
+  /* Contacto 2 cols */
+  .contacto__grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: var(--space-12);
+  }
+
+  /* Footer grid */
+  .footer__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-8);
+  }
+
+  /* Hero */
+  .hero__title--line1 { font-size: 80px; }
+  .hero__title--line2 { font-size: 64px; }
+}
+
+
+/* ── lg: ≥ 1024px ── */
+@media (min-width: 1024px) {
+
+  /* Catálogo 3 cols */
+  .catalogo__grid { grid-template-columns: repeat(3, 1fr); }
+
+  /* Servicios 2 cols */
+  .servicios__grid { grid-template-columns: repeat(2, 1fr); }
+
+  /* Footer 4 cols */
+  .footer__grid { grid-template-columns: 2fr 1fr 1fr 1.5fr; }
+
+  /* Nosotros: texto más ancho */
+  .nosotros__grid { grid-template-columns: 1fr 1.5fr; }
+
+  /* Valores 2x2 */
+  .nosotros__values { grid-template-columns: 1fr 1fr; }
+
+  /* Tokens info */
+  .tokens-info__grid { grid-template-columns: repeat(3, 1fr); }
+
+  /* Footer bottom */
+  .footer__bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+
+/* ── xl: ≥ 1280px ── */
+@media (min-width: 1280px) {
+
+  :root { --container-pad: var(--space-10); }
+
+  /* Catálogo 4 cols */
+  .catalogo__grid { grid-template-columns: repeat(4, 1fr); }
+
+  /* Hero más grande */
+  .hero__title--line1 { font-size: 96px; }
+  .hero__title--line2 { font-size: 80px; }
+}
+
+
+/* ── Print ── */
+@media print {
+  .header, .hero__scroll, .navbar__hamburger,
+  .btn, .compile-challenge, .footer__status { display: none; }
+  body { background: white; color: black; }
+}
